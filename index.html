@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering College</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #003366;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+
+.hero {
+    background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Morgan_Hall_of_Williams_College_in_the_fall_%2827_October_2010%29.jpg/1280px-Morgan_Hall_of_Williams_College_in_the_fall_%2827_October_2010%29.jpg') no-repeat center/cover;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn1 {
+    background: #ff9800;
+    color: white;
+}
+
+.btn2 {
+    background: white;
+    color: black;
+}
+
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.departments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    padding: 20px;
+    background: #f2f2f2;
+    border-radius: 10px;
+}
+
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.highlight-box {
+    background: #e6f0ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
+.card:hover {
+    background: #c00b0b;
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Cherry Engineering College</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Departments</a>
+        <a href="#">Admissions</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Cherry Engineering College</h1>
+    <p>Shaping Future Engineers with Excellence & Innovation</p>
+    <div class="buttons">
+        <button class="btn1">Apply Now</button>
+        <button class="btn2">Explore Programs</button>
+    </div>
+</section>
+
+<section>
+    <h2>About Us</h2>
+    <p>
+        Cherry Engineering College is committed to providing quality education,
+        innovation, and research opportunities for students.lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+</section>
+
+<section>
+    <h2>Departments</h2>
+    <div class="departments">
+        <div class="card">Computer Science</div>
+        <div class="card">Electronics</div>
+        <div class="card">Mechanical</div>
+        <div class="card">Civil</div>
+        <div class="card">Electrical</div>
+    </div>
+</section>
+
+<section>
+    <h2>Highlights</h2>
+    <div class="highlights">
+        <div class="highlight-box">Modern Infrastructure</div>
+        <div class="highlight-box">100% Placements</div>
+        <div class="highlight-box">Experienced Faculty</div>
+        <div class="highlight-box">Research & Innovation</div>
+    </div>
+</section>
+
+<footer>
+    <p>Contact: cherrycollege@email.com | +91 9876543210</p>
+    <p>Address: Hyderabad, India</p>
+    <p>© 2026 Cherry Engineering College</p>
+</footer>
+
+</body>
+</html>
